@@ -1,0 +1,424 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Daniele De Blasio · Software &amp; AI</title>
+    <meta
+      name="description"
+      content="Daniele De Blasio, Computer Science master’s student specializing in AI at the University of Naples Federico II. Explore Privacy RAG, certifications and technical skills."
+    />
+    <meta name="theme-color" content="#030612" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Daniele De Blasio · Software &amp; AI" />
+    <meta
+      property="og:description"
+      content="Computer Science master’s student specializing in AI at the University of Naples Federico II. Explore Privacy RAG, certifications and technical skills."
+    />
+    <meta property="og:url" content="https://daniele04-creator.github.io/" />
+    <meta property="og:image" content="https://daniele04-creator.github.io/assets/portfolio.png" />
+    <meta
+      property="og:image:alt"
+      content="Daniele De Blasio, Software Engineer. Computer Science and Artificial Intelligence."
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="canonical" href="https://daniele04-creator.github.io/" />
+    <link rel="icon" type="image/svg+xml" href="assets/ddb.svg" />
+    <link rel="preload" href="assets/fonts/syne.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="assets/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="site.css" />
+    <script type="module" src="site.js"></script>
+  </head>
+  <body>
+    <div id="ambient" aria-hidden="true"></div>
+    <div id="progress" aria-hidden="true"></div>
+    <div id="pointer" aria-hidden="true"></div>
+    <button id="welcome" hidden aria-label="Skip introduction">
+      <span
+        ><svg class="icon" aria-hidden="true"><use href="assets/ui.svg#CodeXml" /></svg
+        ><svg class="icon" aria-hidden="true"><use href="assets/ui.svg#Layers" /></svg
+        ><svg class="icon" aria-hidden="true"><use href="assets/ui.svg#Zap" /></svg
+      ></span>
+      <strong>Welcome to my <em>Portfolio website</em></strong>
+      <b>DDB</b>
+    </button>
+    <header>
+      <a class="brand" href="#home" aria-label="Daniele De Blasio · Home"
+        ><img src="assets/ddb.svg" alt="DDB" width="72" height="28"
+      /></a>
+      <nav id="navigation" aria-label="Main">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#academic">Academic</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="tools">
+        <button id="replay" aria-label="Replay introduction" title="Replay introduction">
+          <svg class="icon" aria-hidden="true"><use href="assets/ui.svg#Zap" /></svg>
+        </button>
+        <button id="menu" aria-label="Toggle menu" aria-controls="navigation" aria-expanded="false">
+          <svg class="icon" aria-hidden="true"><use href="assets/ui.svg#Menu" /></svg>
+        </button>
+      </div>
+    </header>
+    <main>
+      <section id="home">
+        <div class="lead">
+          <a href="#contact" class="available">Open to work</a>
+          <h1>Software <span>Engineer</span></h1>
+          <p id="roles">
+            <span aria-hidden="true">Computer Science Graduate</span
+            ><span class="sr-only"
+              >Computer Science Graduate, AI Master’s Student, Aspiring AI Engineer, Aspiring Research
+              Engineer</span
+            >
+          </p>
+          <p>
+            I am <strong>Daniele De Blasio</strong>, a Computer Science master’s student specializing in AI at
+            the University of Naples Federico II. I design, build and evaluate AI systems.
+          </p>
+          <div class="actions">
+            <a class="primary" data-open="projects" href="#portfolio"
+              >View Projects
+              <svg class="icon" aria-hidden="true"><use href="assets/ui.svg#ExternalLink" /></svg
+            ></a>
+            <a
+              href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=daniele.deblasio2004%40gmail.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Let's Talk <svg class="icon" aria-hidden="true"><use href="assets/ui.svg#Mail" /></svg
+            ></a>
+          </div>
+          <div class="networks">
+            <a
+              href="https://github.com/Daniele04-creator"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="GitHub"
+              ><img alt="" src="assets/icons/github.svg"
+            /></a>
+            <a
+              href="https://www.linkedin.com/in/daniele-de-blasio-435a741a9/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="LinkedIn"
+              ><b aria-hidden="true">in</b></a
+            >
+            <a
+              href="https://huggingface.co/Daniele-04"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Hugging Face"
+              ><img alt="" src="assets/icons/huggingface.svg"
+            /></a>
+          </div>
+        </div>
+        <div class="float">
+          <div class="editor" data-tilt>
+            <div class="bar"><i></i><i></i><i></i><span>portfolio.js</span></div>
+            <code
+              ><span>const</span> <b>Developer</b> = {
+              <span class="line"><span>name</span>: <q>Daniele De Blasio</q>,</span>
+              <span class="line"><span>role</span>: <q>CS Master’s Student</q>,</span>
+              <span class="line"><span>focus</span>: <q>Artificial Intelligence</q>,</span>
+              <span class="line skills"
+                ><span>skills</span>: [ <q>Python</q>, <q>PyTorch</q>, <q>C++</q>, <q>Linux</q> ]</span
+              >
+              }</code
+            >
+          </div>
+        </div>
+        <a class="down" href="#about" aria-label="About me"
+          ><svg class="icon" aria-hidden="true"><use href="assets/ui.svg#ArrowDown" /></svg
+        ></a>
+      </section>
+      <section id="about">
+        <h2>About <em>Me</em></h2>
+        <div class="bio">
+          <div data-reveal>
+            <h3>Hello, I'm <span>Daniele De Blasio</span></h3>
+            <p>
+              I chose Artificial Intelligence because I’m fascinated by how machines learn, reason and adapt
+              to new situations. I enjoy turning ideas into experiments, understanding why models behave the
+              way they do and exploring how to improve them. My curiosity drives me to continuously learn,
+              experiment and develop new skills.
+            </p>
+            <div class="actions">
+              <a class="primary" href="assets/Daniele-De-Blasio-CV.pdf" download
+                ><svg class="icon" aria-hidden="true"><use href="assets/ui.svg#Download" /></svg> Download
+                CV</a
+              >
+              <a href="#portfolio" data-open="projects"
+                ><svg class="icon" aria-hidden="true"><use href="assets/ui.svg#CodeXml" /></svg> View
+                Projects</a
+              >
+            </div>
+          </div>
+          <div class="portrait" data-reveal>
+            <img src="assets/portrait.jpeg" alt="Daniele De Blasio" loading="lazy" />
+          </div>
+        </div>
+        <div class="stats" data-reveal>
+          <a href="#portfolio" data-open="projects" data-tilt
+            ><span
+              ><svg class="icon" aria-hidden="true"><use href="assets/ui.svg#CodeXml" /></svg
+              ><strong></strong></span
+            ><span
+              >Featured project
+              <svg class="icon" aria-hidden="true"><use href="assets/ui.svg#ArrowUpRight" /></svg></span
+          ></a>
+          <a href="#portfolio" data-open="certificates" data-tilt
+            ><span
+              ><svg class="icon" aria-hidden="true"><use href="assets/ui.svg#Award" /></svg
+              ><strong></strong></span
+            ><span
+              >Certificates
+              <svg class="icon" aria-hidden="true"><use href="assets/ui.svg#ArrowUpRight" /></svg></span
+          ></a>
+          <a href="#portfolio" data-open="techstack" data-tilt
+            ><span
+              ><svg class="icon" aria-hidden="true"><use href="assets/ui.svg#Globe" /></svg
+              ><strong></strong></span
+            ><span
+              >Technologies
+              <svg class="icon" aria-hidden="true"><use href="assets/ui.svg#ArrowUpRight" /></svg></span
+          ></a>
+        </div>
+      </section>
+      <section id="academic">
+        <h2>Academic <em>Foundation</em></h2>
+        <p class="subtitle">Education and technical growth journey</p>
+        <div class="degree" data-reveal>
+          <h3>Master’s Degree in Computer Science</h3>
+          <strong>Artificial Intelligence</strong>
+          <p>University of Naples Federico II</p>
+          <span>2026 — Present</span>
+        </div>
+        <div class="journey">
+          <article data-reveal>
+            <b
+              ><svg class="icon" aria-hidden="true"><use href="assets/ui.svg#CodeXml" /></svg> 2023 – 2026</b
+            >
+            <h3>Computer Science</h3>
+            <span>Bachelor’s degree</span>
+            <h4>Key Concepts</h4>
+            <p>
+              Algorithms and data structures, object-oriented programming, databases, operating systems,
+              software engineering, probability and statistics
+            </p>
+          </article>
+          <article data-reveal>
+            <b
+              ><svg class="icon" aria-hidden="true"><use href="assets/ui.svg#Layers" /></svg> Apr – Jul
+              2026</b
+            >
+            <h3>Thesis &amp; Internship</h3>
+            <span>Infocube · Document retrieval</span>
+            <h4>Key Concepts</h4>
+            <p>Retrieval-augmented generation, Pseudonymisation</p>
+            <h4>Thesis project</h4>
+            <p>Privacy RAG — limiting the exposure of personal data to remote language models.</p>
+          </article>
+          <article data-reveal>
+            <b
+              ><svg class="icon" aria-hidden="true"><use href="assets/ui.svg#Activity" /></svg> Current
+              focus</b
+            >
+            <h3>Artificial Intelligence</h3>
+            <span>Master’s programme</span>
+            <h4>Deep Dives</h4>
+            <p>AI agents, Reinforcement learning, GPU computing</p>
+            <h4>Primary Goal</h4>
+            <p>Build AI systems and evaluate their performance through reproducible experiments.</p>
+            <small>In progress</small>
+          </article>
+        </div>
+      </section>
+      <section id="portfolio">
+        <h2>Portfolio <em>Showcase</em></h2>
+        <p class="subtitle">Explore my work, certifications and tech stack.</p>
+        <div class="tabs" role="tablist" aria-label="Portfolio">
+          <button id="tab-projects" role="tab" aria-selected="true" aria-controls="projects">
+            <svg class="icon" aria-hidden="true"><use href="assets/ui.svg#CodeXml" /></svg> Projects
+          </button>
+          <button id="tab-certificates" role="tab" aria-selected="false" aria-controls="certificates">
+            <svg class="icon" aria-hidden="true"><use href="assets/ui.svg#Award" /></svg> Certificates
+          </button>
+          <button id="tab-techstack" role="tab" aria-selected="false" aria-controls="techstack">
+            <svg class="icon" aria-hidden="true"><use href="assets/ui.svg#Layers" /></svg> Tech Stack
+          </button>
+        </div>
+        <div id="projects" role="tabpanel" aria-labelledby="tab-projects">
+          <article class="feature">
+            <div class="demo">
+              <div id="example" aria-live="polite" aria-atomic="true"></div>
+              <button type="button" class="primary" id="toggle">
+                After <svg class="icon" aria-hidden="true"><use href="assets/ui.svg#ArrowRight" /></svg>
+              </button>
+            </div>
+            <div class="summary">
+              <small>Bachelor’s thesis</small>
+              <h3>Privacy RAG</h3>
+              <p>
+                Privacy RAG replaces detected personal data with temporary aliases before sending text to a
+                remote language model. Repeated values keep the same alias within each request.
+              </p>
+              <div>
+                <a
+                  href="https://github.com/Daniele04-creator/privacy-preserving-rag-thesis"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  ><svg class="icon" aria-hidden="true"><use href="assets/ui.svg#ExternalLink" /></svg>
+                  GitHub</a
+                >
+                <button id="project-info">
+                  Details <svg class="icon" aria-hidden="true"><use href="assets/ui.svg#ArrowRight" /></svg>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+        <div id="certificates" role="tabpanel" aria-labelledby="tab-certificates">
+          <noscript>
+            <h3>Certificates</h3>
+            <a href="assets/certificates/api.jpg">OpenAI Academy · Build With AI – OpenAI API</a>
+            <a href="assets/certificates/AMD-ROCm-Daniele-De-Blasio.pdf">AMD · ROCm Certified Associate</a>
+            <a href="assets/certificates/ml.jpg">DVC School · Reproducible Machine Learning with DVC</a>
+            <a href="assets/certificates/agents.jpg">Hugging Face · Agents Course</a>
+            <a href="assets/certificates/Deep-RL-Daniele-De-Blasio.pdf">Hugging Face · Deep Reinforcement Learning Course</a>
+          </noscript>
+        </div>
+        <div id="techstack" role="tabpanel" aria-labelledby="tab-techstack" hidden></div>
+      </section>
+      <section id="contact">
+        <h2>Contact <em>Me</em></h2>
+        <div class="contact-grid">
+          <div data-reveal>
+            <h3>Let's work together</h3>
+            <div class="address">
+              <svg class="icon" aria-hidden="true"><use href="assets/ui.svg#Mail" /></svg>
+              <div>
+                <h4>Email</h4>
+                <a
+                  href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=daniele.deblasio2004%40gmail.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >daniele.deblasio2004@gmail.com</a
+                >
+              </div>
+            </div>
+            <div class="address">
+              <svg class="icon" aria-hidden="true"><use href="assets/ui.svg#MapPin" /></svg>
+              <div>
+                <h4>Location</h4>
+                Naples, Italy
+              </div>
+            </div>
+            <h4>Find me on</h4>
+            <div class="networks">
+              <a
+                href="https://github.com/Daniele04-creator"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="GitHub"
+                ><img alt="" src="assets/icons/github.svg"
+              /></a>
+              <a
+                href="https://www.linkedin.com/in/daniele-de-blasio-435a741a9/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="LinkedIn"
+                ><b aria-hidden="true">in</b></a
+              >
+              <a
+                href="https://huggingface.co/Daniele-04"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Hugging Face"
+                ><img alt="" src="assets/icons/huggingface.svg"
+              /></a>
+            </div>
+          </div>
+          <form
+            action="https://mail.google.com/mail/"
+            method="get"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-reveal
+          >
+            <input type="hidden" name="view" value="cm" /><input type="hidden" name="fs" value="1" />
+            <input type="hidden" name="to" value="daniele.deblasio2004@gmail.com" />
+            <label>Your Name<input autocomplete="name" id="sender" required maxlength="100" /></label>
+            <label
+              >Email Address<input autocomplete="email" type="email" id="reply" required maxlength="254"
+            /></label>
+            <label>Subject<input name="su" maxlength="160" /></label>
+            <label>Message<textarea name="body" required rows="7" maxlength="4000"></textarea></label>
+            <button class="primary">
+              <svg class="icon" aria-hidden="true"><use href="assets/ui.svg#ExternalLink" /></svg> Open draft
+              in Gmail
+            </button>
+          </form>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div>
+        <a class="brand" href="#home" aria-label="Daniele De Blasio · Home"
+          ><img src="assets/ddb.svg" alt="DDB" width="72" height="28"
+        /></a>
+        <p>Daniele De Blasio<br />Naples, Italy</p>
+      </div>
+      <div>
+        <h4>Quick links</h4>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#academic">Academic</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div>
+        <h4>Connect</h4>
+        <a
+          href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=daniele.deblasio2004%40gmail.com"
+          target="_blank"
+          rel="noopener noreferrer"
+          >daniele.deblasio2004@gmail.com</a
+        >
+        <div class="networks">
+          <a
+            href="https://github.com/Daniele04-creator"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="GitHub"
+            ><img alt="" src="assets/icons/github.svg"
+          /></a>
+          <a
+            href="https://www.linkedin.com/in/daniele-de-blasio-435a741a9/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="LinkedIn"
+            ><b aria-hidden="true">in</b></a
+          >
+          <a
+            href="https://huggingface.co/Daniele-04"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Hugging Face"
+            ><img alt="" src="assets/icons/huggingface.svg"
+          /></a>
+        </div>
+      </div>
+      <p>© <span id="year">2026</span> Daniele De Blasio. All rights reserved.</p>
+    </footer>
+    <dialog aria-labelledby="detail-title">
+      <button id="close" aria-label="Close">
+        <svg class="icon" aria-hidden="true"><use href="assets/ui.svg#X" /></svg>
+      </button>
+      <div id="content"></div>
+    </dialog>
+  </body>
+</html>
