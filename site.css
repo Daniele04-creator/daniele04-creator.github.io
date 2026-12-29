@@ -677,6 +677,19 @@ h4,
 .stats strong {
   font: 600 46px/1 var(--display);
   letter-spacing: 0;
+  white-space: nowrap;
+}
+.stats span:last-child {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  row-gap: 5px;
+}
+.stats small {
+  grid-column: 1 / -1;
+  color: var(--muted);
+  font: 500 13px/1.4 DM, sans-serif;
+  text-transform: none;
+  letter-spacing: normal;
 }
 .stats span:last-child .icon {
   color: #7d8ba6;
@@ -1706,6 +1719,17 @@ dialog.case-study {
     grid-template-columns: 1fr 0.75fr 1.2fr;
   }
 }
+@media (min-width: 761px) and (max-width: 930px) {
+  .stats a {
+    padding-inline: 16px;
+  }
+  .stats span {
+    font-size: 11px;
+  }
+  .stats small {
+    font-size: 12px;
+  }
+}
 @media (max-width: 760px) {
   header {
     inset: 10px 0 auto;
@@ -1836,6 +1860,7 @@ dialog.case-study {
   }
   .stats {
     grid-template-columns: 1fr;
+    grid-auto-rows: 1fr;
     gap: 12px;
   }
   .stats a {
@@ -1850,9 +1875,13 @@ dialog.case-study {
     flex: 1;
   }
   .stats strong {
-    font-size: 27px;
-    width: 34px;
+    font-size: 24px;
+    width: 36px;
     text-align: right;
+  }
+  .stats small {
+    font-size: 12px;
+    text-wrap: balance;
   }
   .degree {
     margin-bottom: 42px;
