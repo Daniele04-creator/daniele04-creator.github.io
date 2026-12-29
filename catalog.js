@@ -89,6 +89,8 @@ export const stack = {
     ['llama.cpp', 'llama-cpp.svg'],
     ['Unsloth', 'unsloth.png'],
     ['Gradio', 'gradio.svg'],
+    ['OpenAI', 'openai-blossom.svg', { logoOnly: true }],
+    ['Promptfoo', 'promptfoo.svg', { logoOnly: true }],
   ],
   'Systems & MLOps': [
     ['Linux', 'linux.png'],

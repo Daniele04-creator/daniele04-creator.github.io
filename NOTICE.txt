@@ -4,6 +4,9 @@ HTML5 badge by W3C https://www.w3.org/html/logo/ (CC BY 3.0). CSS Next logo (CC0
 
 Brand names and marks belong to their respective owners. Organization marks from Simple Icons (CC0), Hugging Face brand assets and Devicon.
 
+OpenAI Blossom (white) from the official OpenAI logo kit, https://openai.com/brand/
+Promptfoo panda from the official press kit, https://www.promptfoo.dev/press/ (https://www.promptfoo.dev/img/logo-panda.svg)
+
 Stable-Baselines3 logo by L.M. Tenkes, from https://github.com/DLR-RM/stable-baselines3/tree/master/docs/_static/img
 AMD ROCm mark from https://github.com/ROCm/ROCm/tree/develop/docs/images
 llama.cpp icon from https://github.com/ggml-org/llama-brand
