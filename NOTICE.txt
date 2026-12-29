@@ -11,7 +11,7 @@ Gymnasium mark from Farama Foundation, https://github.com/Farama-Foundation/Gymn
 pandas mark from https://pandas.pydata.org/static/img/pandas_mark_white.svg
 MLflow, Neon, Render, ONNX and Unity marks from Simple Icons (CC0), https://simpleicons.org/
 
-LangGraph, LangChain and Gradio icons from Lobe Icons, https://github.com/lobehub/lobe-icons
+Codex, LangGraph, LangChain and Gradio icons from Lobe Icons, https://github.com/lobehub/lobe-icons
 MIT License
 
 Copyright (c) 2023 LobeHub

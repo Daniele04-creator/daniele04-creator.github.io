@@ -85,6 +85,7 @@ export const stack = {
   ],
   'AI Agents & LLMs': [
     ['Hugging Face', 'huggingface.svg'],
+    ['OpenAI Codex', 'codex.svg'],
     ['LangGraph', 'langgraph.svg'],
     ['LangChain Core', 'langchain.svg'],
     ['llama.cpp', 'llama-cpp.svg'],
