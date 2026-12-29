@@ -468,7 +468,7 @@ dialog p,
 }
 code {
   display: block;
-  padding: 28px;
+  padding: 28px 22px 28px 28px;
   color: #99aac5;
   font: 400 clamp(12px, 1.08vw, 14px)/1.65 var(--mono);
 }
@@ -491,6 +491,22 @@ code b {
 }
 .skills {
   padding-block: 8px;
+  font-size: min(1em, 13px);
+}
+.skills a {
+  display: inline-block;
+  font-size: min(1em, 12px);
+  white-space: nowrap;
+  color: var(--sky);
+  text-underline-offset: 3px;
+}
+.skills a::before {
+  content: '// ';
+  color: #99aac5;
+}
+.skills a:hover,
+.skills a:focus-visible {
+  text-decoration: underline;
 }
 .skills q {
   color: #ebf3ff;
