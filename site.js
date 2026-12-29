@@ -33,8 +33,8 @@ one('#techstack').innerHTML = Object.entries(stack)
   <h3>${group}</h3>
   <ul>${entries
     .map(
-      ([label, image, { logoOnly = false } = {}]) => `
-    <li><img loading="lazy" width="42" height="38" alt="${logoOnly ? label : ''}" src="assets/icons/${image}">${logoOnly ? '' : `<span>${label}</span>`}</li>`,
+      ([label, image]) => `
+    <li><img loading="lazy" width="42" height="38" alt="" src="assets/icons/${image}"><span>${label}</span></li>`,
     )
     .join('')}
   </ul>`,

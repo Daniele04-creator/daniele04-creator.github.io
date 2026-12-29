@@ -1140,10 +1140,6 @@ h4,
   height: 38px;
   object-fit: contain;
 }
-#techstack img:only-child {
-  width: 56px;
-  height: 56px;
-}
 #techstack img[src$='openai-blossom.svg'] {
   /* The official SVG includes clear space around the mark. */
   scale: 1.75;
@@ -1976,10 +1972,6 @@ dialog.case-study {
   #techstack img {
     width: 35px;
     height: 32px;
-  }
-  #techstack img:only-child {
-    width: 46px;
-    height: 46px;
   }
   #techstack li span {
     font-size: 13px;
