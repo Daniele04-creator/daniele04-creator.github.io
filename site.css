@@ -485,7 +485,8 @@ code b {
 .line > span {
   color: #98cbff;
 }
-.line q {
+.line q,
+.skills a {
   quotes: '"' '"';
   color: #72ebbd;
 }
@@ -497,11 +498,9 @@ code b {
   display: inline-block;
   font-size: min(1em, 12px);
   white-space: nowrap;
-  color: var(--sky);
   text-underline-offset: 3px;
 }
 .skills a q {
-  color: inherit;
   white-space: nowrap;
 }
 .skills a:hover,
@@ -509,7 +508,6 @@ code b {
   text-decoration: underline;
 }
 .skills q {
-  color: #ebf3ff;
   font-weight: 500;
   white-space: nowrap;
 }
