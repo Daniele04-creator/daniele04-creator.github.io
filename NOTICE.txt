@@ -11,6 +11,7 @@ TRL logo from https://github.com/huggingface/trl/blob/main/assets/logo-dark.png
 vLLM mark from https://www.vllm.ai/vLLM-Full-Dark-Mode-Logo.svg
 Gymnasium mark from Farama Foundation, https://github.com/Farama-Foundation/Gymnasium/blob/main/docs/_static/img/gymnasium_white.svg
 pandas mark from https://pandas.pydata.org/static/img/pandas_mark_white.svg
+scikit-learn logo from https://scikit-learn.org/stable/_static/scikit-learn-logo-without-subtitle.svg
 MLflow, Neon, Render, ONNX and Unity marks from Simple Icons (CC0), https://simpleicons.org/
 
 Codex, LangGraph, LangChain and Gradio icons from Lobe Icons, https://github.com/lobehub/lobe-icons

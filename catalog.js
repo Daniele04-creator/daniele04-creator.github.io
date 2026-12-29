@@ -72,6 +72,7 @@ export const courses = [
 export const stack = {
   'AI & ML': [
     ['PyTorch', 'pytorch.webp'],
+    ['scikit-learn', 'scikit-learn.svg'],
     ['NumPy', 'numpy.svg'],
     ['Pandas', 'pandas.svg'],
     ['Matplotlib', 'matplotlib.svg'],
@@ -98,7 +99,6 @@ export const stack = {
     ['ONNX', 'onnx.svg'],
     ['AMD ROCm', 'rocm.png'],
     ['HIP', 'hip.svg'],
-    ['OpenAI Codex', 'codex.svg'],
   ],
   Languages: [
     ['Python', 'python.svg'],
