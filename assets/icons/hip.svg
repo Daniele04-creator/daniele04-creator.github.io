@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
+  <title>HIP</title>
+  <g stroke="#ff866c" stroke-width="2.5" stroke-linecap="round">
+    <path d="M14 4v5m10-5v5m10-5v5M14 39v5m10-5v5m10-5v5M2 18h4m-4 12h4m36-12h4m-4 12h4"/>
+    <rect x="6" y="9" width="36" height="30" rx="5" fill="#391f30"/>
+  </g>
+  <path stroke="#ffae92" stroke-width="2.8" d="M13 17v14m7-14v14m-7-7h7m5-7v14m5 0V18.4h3.5a3.5 3.5 0 0 1 0 7H30"/>
+</svg>

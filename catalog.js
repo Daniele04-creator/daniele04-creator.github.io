@@ -70,27 +70,50 @@ export const courses = [
 ];
 
 export const stack = {
-  'Machine learning': [
+  'Machine Learning & GPU Computing': [
     ['PyTorch', 'pytorch.webp'],
-    ['Hugging Face Transformers', 'huggingface.svg'],
-    ['Unsloth', 'unsloth.png'],
+    ['NumPy', 'numpy.svg'],
+    ['Stable-Baselines3', 'sb3.png'],
+    ['AMD ROCm', 'rocm.png'],
+    ['HIP', 'hip.svg'],
   ],
-  'Programming languages': [
+  'AI Agents & LLMs': [
+    ['Hugging Face', 'huggingface.svg'],
+    ['LangGraph', 'langgraph.svg'],
+    ['LangChain Core', 'langchain.svg'],
+    ['llama.cpp', 'llama-cpp.svg'],
+    ['Unsloth', 'unsloth.png'],
+    ['Gradio', 'gradio.svg'],
+  ],
+  'MLOps & Systems': [
+    ['Linux', 'linux.png'],
+    ['Docker', 'docker.svg'],
+    ['Git', 'git.svg'],
+    ['DVC', 'dvc.svg'],
+    ['MLflow', 'mlflow.svg'],
+  ],
+  'Cloud & Databases': [
+    ['Azure', 'azure.svg'],
+    ['Render', 'render.svg'],
+    ['Neon', 'neon.svg'],
+    ['PostgreSQL', 'postgresql.svg'],
+    ['Oracle Database', 'oracle.svg'],
+  ],
+  'Programming Languages': [
     ['Python', 'python.svg'],
-    ['C', 'c-original.svg'],
     ['C++', 'cplusplus.png'],
+    ['C', 'c-original.svg'],
     ['Java', 'java.svg'],
     ['TypeScript', 'typescript.svg'],
-  ],
-  'Web development': [
-    ['HTML', 'html.svg'],
-    ['CSS', 'css.svg'],
     ['JavaScript', 'javascript.svg'],
-    ['React', 'react.svg'],
-    ['Spring Boot', 'spring-boot.svg'],
   ],
-  'Cloud & systems': [
-    ['Azure', 'azure.svg'],
-    ['Linux', 'linux.png'],
+  'Web Development & APIs': [
+    ['FastAPI', 'fastapi.svg'],
+    ['Node.js', 'nodejs.svg'],
+    ['NestJS', 'nestjs.svg'],
+    ['Fastify', 'fastify.svg'],
+    ['Spring Boot', 'spring-boot.svg'],
+    ['React', 'react.svg'],
+    ['Angular', 'angular.svg'],
   ],
 };
