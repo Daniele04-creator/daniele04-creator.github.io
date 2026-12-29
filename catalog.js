@@ -81,6 +81,8 @@ export const stack = {
   ],
   'LLMs & Agents': [
     ['Hugging Face', 'huggingface.svg'],
+    ['TRL', 'trl.png'],
+    ['vLLM', 'vllm.svg#svgView(viewBox(29,66,72,72))'],
     ['LangGraph', 'langgraph.svg'],
     ['LangChain Core', 'langchain.svg'],
     ['llama.cpp', 'llama-cpp.svg'],

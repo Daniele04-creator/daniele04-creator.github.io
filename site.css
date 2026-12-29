@@ -1149,6 +1149,9 @@ h4,
 #techstack img[src$='huggingface.svg'] {
   scale: 1.2;
 }
+#techstack img[src$='trl.png'] {
+  scale: 1.55;
+}
 
 #techstack img[src$='rocm.png'] {
   scale: 1.65;
@@ -1180,6 +1183,9 @@ h4,
   #techstack ul:has(> :nth-child(7):last-child) {
     --columns: 7;
   }
+  #techstack ul:has(> :nth-child(8):last-child) {
+    --columns: 8;
+  }
   #techstack ul:has(> :nth-child(9):last-child) {
     --columns: 5;
     max-width: calc(5 * 174px + 4 * var(--stack-gap));
@@ -1191,11 +1197,13 @@ h4,
 }
 @media (min-width: 481px) and (max-width: 999px) {
   #techstack ul:has(> :nth-child(7):last-child),
+  #techstack ul:has(> :nth-child(8):last-child),
   #techstack ul:has(> :nth-child(12)) {
     max-width: 660px;
     margin-inline: auto;
   }
   #techstack ul:has(> :nth-child(7):last-child) li,
+  #techstack ul:has(> :nth-child(8):last-child) li,
   #techstack ul:has(> :nth-child(12)) li {
     width: min(142px, calc((100% - 3 * var(--stack-gap)) / 4));
   }
@@ -2086,7 +2094,8 @@ dialog.case-study {
   #techstack li span {
     font-size: 12px;
   }
-  #techstack ul:has(> :nth-child(6):last-child) li {
+  #techstack ul:has(> :nth-child(6):last-child) li,
+  #techstack ul:has(> :nth-child(8):last-child) li {
     width: calc(50% - 6px);
   }
   .stats a {
