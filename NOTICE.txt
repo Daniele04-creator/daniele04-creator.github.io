@@ -7,7 +7,9 @@ Brand names and marks belong to their respective owners. Organization marks from
 Stable-Baselines3 logo by L.M. Tenkes, from https://github.com/DLR-RM/stable-baselines3/tree/master/docs/_static/img
 AMD ROCm mark from https://github.com/ROCm/ROCm/tree/develop/docs/images
 llama.cpp icon from https://github.com/ggml-org/llama-brand
-MLflow, Neon and Render marks from Simple Icons (CC0), https://simpleicons.org/
+Gymnasium mark from Farama Foundation, https://github.com/Farama-Foundation/Gymnasium/blob/main/docs/_static/img/gymnasium_white.svg
+pandas mark from https://pandas.pydata.org/static/img/pandas_mark_white.svg
+MLflow, Neon, Render, ONNX and Unity marks from Simple Icons (CC0), https://simpleicons.org/
 
 LangGraph, LangChain and Gradio icons from Lobe Icons, https://github.com/lobehub/lobe-icons
 MIT License
@@ -32,7 +34,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-C, NumPy, Docker, Git, Node.js, FastAPI, NestJS, Fastify, Angular, Oracle and PostgreSQL icons from Devicon, https://github.com/devicons/devicon
+C, NumPy, Matplotlib, Docker, Git, Node.js, FastAPI, NestJS, Fastify, Angular, Oracle and PostgreSQL icons from Devicon, https://github.com/devicons/devicon
 The MIT License (MIT)
 
 Copyright (c) 2015 konpa

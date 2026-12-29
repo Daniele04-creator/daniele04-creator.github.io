@@ -73,9 +73,15 @@ export const stack = {
   'Machine Learning & GPU Computing': [
     ['PyTorch', 'pytorch.webp'],
     ['NumPy', 'numpy.svg'],
-    ['Stable-Baselines3', 'sb3.png'],
+    ['Pandas', 'pandas.svg'],
+    ['Matplotlib', 'matplotlib.svg'],
     ['AMD ROCm', 'rocm.png'],
     ['HIP', 'hip.svg'],
+  ],
+  'Reinforcement Learning': [
+    ['Stable-Baselines3', 'sb3.png'],
+    ['Gymnasium', 'gymnasium.svg'],
+    ['Unity ML-Agents', 'unity.svg'],
   ],
   'AI Agents & LLMs': [
     ['Hugging Face', 'huggingface.svg'],
@@ -91,6 +97,7 @@ export const stack = {
     ['Git', 'git.svg'],
     ['DVC', 'dvc.svg'],
     ['MLflow', 'mlflow.svg'],
+    ['ONNX', 'onnx.svg'],
   ],
   'Cloud & Databases': [
     ['Azure', 'azure.svg'],
