@@ -500,9 +500,9 @@ code b {
   color: var(--sky);
   text-underline-offset: 3px;
 }
-.skills a::before {
-  content: '// ';
-  color: #99aac5;
+.skills a q {
+  color: inherit;
+  white-space: nowrap;
 }
 .skills a:hover,
 .skills a:focus-visible {
