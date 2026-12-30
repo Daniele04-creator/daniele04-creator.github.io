@@ -87,7 +87,6 @@ export const stack = {
     ['LangGraph', 'langgraph.svg'],
     ['LangChain Core', 'langchain.svg'],
     ['llama.cpp', 'llama-cpp.svg'],
-    ['Unsloth', 'unsloth.png'],
     ['Gradio', 'gradio.svg'],
     ['OpenAI', 'openai-blossom.svg'],
     ['Promptfoo', 'promptfoo.svg'],
@@ -110,13 +109,12 @@ export const stack = {
     ['TypeScript', 'typescript.svg'],
     ['JavaScript', 'javascript.svg'],
   ],
-  'Web & Cloud': [
+  'Web & Databases': [
     ['FastAPI', 'fastapi.svg'],
     ['Node.js', 'nodejs.svg'],
     ['NestJS', 'nestjs.svg'],
     ['Spring Boot', 'spring-boot.svg'],
     ['React', 'react.svg'],
-    ['Azure', 'azure.svg'],
     ['PostgreSQL', 'postgresql.svg'],
   ],
 };
