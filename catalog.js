@@ -109,12 +109,13 @@ export const stack = {
     ['TypeScript', 'typescript.svg'],
     ['JavaScript', 'javascript.svg'],
   ],
-  'Web & Databases': [
+  'Web & Cloud': [
     ['FastAPI', 'fastapi.svg'],
     ['Node.js', 'nodejs.svg'],
     ['NestJS', 'nestjs.svg'],
     ['Spring Boot', 'spring-boot.svg'],
     ['React', 'react.svg'],
+    ['Azure', 'azure.svg'],
     ['PostgreSQL', 'postgresql.svg'],
   ],
 };
